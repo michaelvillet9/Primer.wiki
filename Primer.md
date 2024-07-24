@@ -1,0 +1,1 @@
+[B2B data enrichment](https://www.sayprimer.com/blog/the-untapped-potential-of-b2b-data-enrichment) provides a way to gain a more complete view of your customers, products, and markets. With enriched data, you can identify customer segments, personalize marketing campaigns, optimize your product portfolio, and discover new areas for business expansion.
